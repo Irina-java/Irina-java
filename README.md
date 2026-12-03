@@ -38,6 +38,14 @@
 
 ### Ручное тестирование
 
+| Проект | Описание | Инструменты |
+| --- | --- | --- |
+| [Яндекс Самокат — дипломный проект](https://docs.google.com/spreadsheets/d/1zgK8d4N06toROVng8hMWsgZmtUcZQIsYlFqjNEGjOwU/edit?usp=drive_link) | Ручное тестирование веб- и мобильного приложения, анализ требований, составление чек-листов и тест-кейсов, кроссбраузерное тестирование, оформление баг-репортов | Chrome, Яндекс Браузер, Android Studio |
+| [Яндекс Маршруты — тест-анализ и тест-дизайн](https://docs.google.com/spreadsheets/d/1YoCEochJXekQ8nQg74RWQ1fHUpKpeyqSfZjXUzQ8jyc/edit?usp=drive_link) | Декомпозиция требований, применение классов эквивалентности и граничных значений, проверка валидации полей, разработка и выполнение тест-кейсов, оформление баг-репортов | Chrome, Google Таблицы |
+| [Яндекс Маршруты — тестирование каршеринга](https://docs.google.com/spreadsheets/d/1EvXZEGzKtEO0OkxYgPfbvmDJn04fHARohwRAN_Fsk-k/edit?usp=drive_link) | Функциональное и кроссбраузерное тестирование, проверка вёрстки на соответствие макетам, проверка логики бронирования автомобиля | Figma, Firefox, Яндекс Браузер |
+| [Яндекс Метро — мобильное тестирование](https://docs.google.com/spreadsheets/d/1oMGqhtwoutxNj-eTdhMThoXshQdyDwNwEVscMaxo9u4/edit?usp=drive_link) | Функциональное и регрессионное тестирование мобильного приложения, составление чек-листов, оформление баг-репортов | Android Studio |
+| [Яндекс Прилавок — ручное тестирование API](https://docs.google.com/spreadsheets/d/13UeUkruTD0kZ-gccElXVNB_js7SR4BGZCNZ4ASSeAZk/edit?usp=drive_link) | Тестирование REST API, позитивные и негативные сценарии, проверка валидации данных, кодов и тела ответа, оформление баг-репортов | Postman |
+
 ### Автоматизация тестирования
 
 Дипломный проект Яндекс Практикума — тестирование приложения Stellar Burgers.
